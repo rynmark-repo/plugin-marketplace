@@ -280,6 +280,19 @@
       "homepage": "https://browser-use.com",
       "keywords": ["browser use", "browser-use", "browser use cloud"],
       "domains": ["browser-use.com", "cloud.browser-use.com"]
+    },
+    {
+      "name": "nexfade",
+      "description": "Create one-time, encrypted NexFade links for files and notes, then manage their status from Grok.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rynmark-repo/nexfade-grok-plugin.git",
+        "sha": "7f819df0787ba383bc2532b19926b589469bfed9"
+      },
+      "homepage": "https://www.nexfade.com/integrations/grok",
+      "keywords": ["nexfade", "nexfade secure link", "nexfade encrypted sharing"],
+      "domains": ["nexfade.com", "www.nexfade.com"]
     }
   ]
 }
